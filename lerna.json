@@ -1,0 +1,8 @@
+{
+  "version": "independent",
+  "npmClient": "npm",
+  "changelogPreset": {
+    "name": "conventionalcommits"
+  },
+  "ignoreChanges": ["**/package-lock.json"]
+}
